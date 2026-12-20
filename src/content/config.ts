@@ -19,6 +19,7 @@ const posts = defineCollection({
       "web",
       "cloud",
       "ctf",
+      "tools",
     ]),
 
     os: z.array(z.enum(["linux", "windows", "macos", "all"])),

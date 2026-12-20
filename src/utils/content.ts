@@ -12,7 +12,8 @@ export type Category =
   | "evasion"
   | "web"
   | "cloud"
-  | "ctf";
+  | "ctf"
+  | "tools";
 
 export type Difficulty = "easy" | "medium" | "hard" | "expert";
 
@@ -110,6 +111,13 @@ export const CATEGORY_META: Record<
     bg: "bg-[#00e5ff]/10",
     border: "border-[#00e5ff]/30",
     icon: "🚩",
+  },
+  tools: {
+    label: "Tools",
+    color: "text-[#64ffda]",
+    bg: "bg-[#64ffda]/10",
+    border: "border-[#64ffda]/30",
+    icon: "🛠",
   },
 };
 
