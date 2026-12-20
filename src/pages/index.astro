@@ -29,8 +29,8 @@ const sortedEN   = sortPostsByDate(publishedEN);
 
 const recent     = [...sortedPT.slice(0, 6), ...sortedEN.slice(0, 6)].sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
-const featuredPT = sortedPT[0];
-const featuredEN = sortedEN[0];
+const featuredPT = sortedPT.find(p => p.data.category !== 'podcast');
+const featuredEN = sortedEN.find(p => p.data.category !== 'podcast');
 const featuredPosts = [featuredPT, featuredEN].filter(Boolean);
 const latestPodcast = sortedPT.find(p => p.data.category === 'podcast');
 
