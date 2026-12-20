@@ -8,7 +8,7 @@ difficulty: medium
 mitre_tactic: TA0009
 mitre_technique: T1530
 tags: [aws, s3, cloud, misconfiguration, iam, hardening, blue-team]
-status: draft
+status: published
 lang: en
 lang_original: pt
 titleEn: "Misconfigured S3 Buckets — Auditing and Hardening AWS Storage"

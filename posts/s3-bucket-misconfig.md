@@ -8,7 +8,7 @@ difficulty: medium
 mitre_tactic: TA0009
 mitre_technique: T1530
 tags: [aws, s3, cloud, misconfiguration, iam, hardening, blue-team]
-status: draft
+status: published
 lang: pt
 readingTime: 11
 ---
