@@ -32,6 +32,7 @@ const recent     = [...sortedPT.slice(0, 6), ...sortedEN.slice(0, 6)].sort((a, b
 const featuredPT = sortedPT[0];
 const featuredEN = sortedEN[0];
 const featuredPosts = [featuredPT, featuredEN].filter(Boolean);
+const latestPodcast = sortedPT.find(p => p.data.category === 'podcast');
 
 const topTags    = getAllTags(publishedPT).slice(0, 16);
 
@@ -167,6 +168,42 @@ const totalTags   = getAllTags(publishedPT).length;
 
   </section>
 
+  <!-- ── Podcast highlight ──────────────────────────────────────────────────── -->
+  {latestPodcast && (
+    <section class="border-b border-[#1c1c1c]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="section-heading">🎙 podcast — briefing cyber</h2>
+          <a href={tagUrl(base, 'podcast')} class="text-[0.7rem] font-mono text-[#6e7681] hover:text-[#f48fb1] transition-colors">todos os episódios →</a>
+        </div>
+
+        <div class="relative overflow-hidden rounded-lg border border-[#f48fb1]/25 bg-[#111111]">
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-[#f48fb1]"></div>
+          <div class="p-6 md:p-8">
+            <div class="flex flex-wrap items-center gap-3 mb-3">
+              <span class="inline-flex items-center px-2 py-0.5 rounded font-mono text-[0.65rem] tracking-widest uppercase text-[#f48fb1] bg-[#f48fb1]/10 border border-[#f48fb1]/30">🎙&nbsp;Podcast</span>
+              <span class="text-[0.7rem] font-mono text-[#6e7681]">{formatDate(latestPodcast.data.date)}</span>
+            </div>
+            <a href={postUrl(base, latestPodcast.id)} class="group">
+              <h3 class="text-xl md:text-2xl font-bold font-mono text-[#c9d1d9] group-hover:text-[#f48fb1] transition-colors mb-2">
+                {latestPodcast.data.title}
+              </h3>
+            </a>
+            <p class="text-[#6e7681] text-sm font-mono leading-relaxed mb-5 max-w-2xl">
+              {latestPodcast.data.description}
+            </p>
+            {latestPodcast.data.audio && (
+              <audio controls preload="metadata" src={`${base}${latestPodcast.data.audio}`} class="w-full mb-5"></audio>
+            )}
+            <a href={postUrl(base, latestPodcast.id)} class="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono text-[#f48fb1] border border-[#f48fb1]/30 rounded hover:bg-[#f48fb1]/10 transition-all duration-200">
+              ver notas do episódio →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
   <!-- ── Category Grid ──────────────────────────────────────────────────────── -->
   <section class="border-b border-[#1c1c1c]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -223,6 +260,8 @@ const totalTags   = getAllTags(publishedPT).length;
               featured.data.category === 'evasion'     ? 'bg-[#00ff41]' :
               featured.data.category === 'web'         ? 'bg-[#26c6da]' :
               featured.data.category === 'exfil'       ? 'bg-[#ff9800]' :
+              featured.data.category === 'tools'       ? 'bg-[#64ffda]' :
+              featured.data.category === 'podcast'     ? 'bg-[#f48fb1]' :
                                                          'bg-[#82b1ff]',
             ]}
           />

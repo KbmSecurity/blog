@@ -303,6 +303,24 @@
     background: rgba(128, 203, 196, 0.08);
 }
 
+.cat-ctf {
+    color: #00e5ff;
+    border-color: #00e5ff;
+    background: rgba(0, 229, 255, 0.08);
+}
+
+.cat-tools {
+    color: #64ffda;
+    border-color: #64ffda;
+    background: rgba(100, 255, 218, 0.08);
+}
+
+.cat-podcast {
+    color: #f48fb1;
+    border-color: #f48fb1;
+    background: rgba(244, 143, 177, 0.08);
+}
+
 /* OS badge */
 .os-badge {
     display: inline-flex;
