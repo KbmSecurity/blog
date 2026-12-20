@@ -353,6 +353,26 @@ const breadcrumbs = [
                     )
                 }
 
+                <!-- ── Audio episode player (podcast) ─────────────────────────────── -->
+                {
+                    post.data.audio && (
+                        <div class="mb-8 p-4 rounded-lg border border-[var(--green)]/20 bg-[var(--green)]/5 animate-fade-in-up animate-delay-1">
+                            <div class="flex items-center gap-2 mb-3 text-[var(--green)] font-mono text-[0.7rem] uppercase tracking-widest">
+                                <span>🎙</span>
+                                <span data-i18n="post.audio.listen">Ouça o episódio</span>
+                            </div>
+                            <audio
+                                controls
+                                preload="metadata"
+                                src={`${base}${post.data.audio}`}
+                                class="w-full"
+                            >
+                                <a href={`${base}${post.data.audio}`}>Baixar o áudio</a>
+                            </audio>
+                        </div>
+                    )
+                }
+
                 <!-- ── Article body ──────────────────────────────────────────────── -->
                 <div
                     class="post-content animate-fade-in-up animate-delay-2"

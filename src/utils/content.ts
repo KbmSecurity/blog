@@ -13,7 +13,8 @@ export type Category =
   | "web"
   | "cloud"
   | "ctf"
-  | "tools";
+  | "tools"
+  | "podcast";
 
 export type Difficulty = "easy" | "medium" | "hard" | "expert";
 
@@ -118,6 +119,13 @@ export const CATEGORY_META: Record<
     bg: "bg-[#64ffda]/10",
     border: "border-[#64ffda]/30",
     icon: "🛠",
+  },
+  podcast: {
+    label: "Podcast",
+    color: "text-[#f48fb1]",
+    bg: "bg-[#f48fb1]/10",
+    border: "border-[#f48fb1]/30",
+    icon: "🎙",
   },
 };
 

@@ -20,6 +20,7 @@ const posts = defineCollection({
       "cloud",
       "ctf",
       "tools",
+      "podcast",
     ]),
 
     os: z.array(z.enum(["linux", "windows", "macos", "all"])),
@@ -37,6 +38,9 @@ const posts = defineCollection({
 
     /** draft posts are hidden from all public routes */
     status: z.enum(["draft", "published"]),
+
+    /** Optional audio episode path (relative to base), e.g. podcasts/ep.mp3 */
+    audio: z.string().optional(),
 
     /** Estimated reading time in minutes — auto-calculated from body if omitted */
     readingTime: z.number().optional(),
