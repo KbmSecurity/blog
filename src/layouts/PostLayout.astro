@@ -369,6 +369,18 @@ const breadcrumbs = [
                             >
                                 <a href={`${base}${post.data.audio}`}>Baixar o áudio</a>
                             </audio>
+                            <div class="mt-2 flex justify-end">
+                                <a
+                                    href={`${base}${post.data.audio}`}
+                                    download
+                                    class="inline-flex items-center gap-1.5 text-[0.7rem] font-mono text-[var(--text-dim)] hover:text-[var(--green)] transition-colors duration-150"
+                                >
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+                                    </svg>
+                                    <span data-i18n="post.audio.download">Baixar MP3</span>
+                                </a>
+                            </div>
                         </div>
                     )
                 }
