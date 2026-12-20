@@ -1,5 +1,5 @@
 ---
-title: "Briefing Cyber #01 — Prazos da CISA e Falhas Críticas"
+title: "Briefing Cyber #01 — Quando a Defesa Vira Porta de Entrada"
 date: 2026-12-20
 description: "Estreia do Briefing Cyber: as falhas críticas em appliances de borda, os prazos de correção da CISA (catálogo KEV) e o que priorizar nesta semana. Episódio de ~6 min."
 category: podcast
