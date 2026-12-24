@@ -8,7 +8,7 @@ difficulty: medium
 mitre_tactic: TA0010
 mitre_technique: T1048.003
 tags: [dns, exfil, tunneling, dnscat2, iodine, exfiltration]
-status: draft
+status: published
 lang: pt
 ---
 
