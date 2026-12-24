@@ -8,7 +8,7 @@ difficulty: medium
 mitre_tactic: TA0004
 mitre_technique: T1548
 tags: [capabilities, linux, privesc, getcap, setcap, gtfobins, hardening]
-status: draft
+status: published
 lang: en
 lang_original: pt
 ---
