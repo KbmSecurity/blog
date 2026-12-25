@@ -32,13 +32,15 @@ const CAT_COLOR: Record<string, string> = {
   privesc: "#ff3c3c",
   lateral: "#c792ea",
   exfil: "#ff9800",
-  evasion: "#00ff41",
+  evasion: "#ff596b",
   web: "#26c6da",
   cloud: "#82b1ff",
+  podcast: "#f48fb1",
+  tools: "#85d3ff",
 };
 
 const DIFF_COLOR: Record<string, string> = {
-  easy: "#00ff41",
+  easy: "#96d6ff",
   medium: "#ffd700",
   hard: "#ff9800",
   expert: "#ff3c3c",
@@ -271,8 +273,8 @@ export default function Search({ baseUrl }: SearchProps) {
           whiteSpace: "nowrap",
         }}
         onMouseEnter={(e) => {
-          (e.currentTarget as HTMLButtonElement).style.borderColor = "#00ff41";
-          (e.currentTarget as HTMLButtonElement).style.color = "#00ff41";
+          (e.currentTarget as HTMLButtonElement).style.borderColor = "#ff596b";
+          (e.currentTarget as HTMLButtonElement).style.color = "#ff596b";
         }}
         onMouseLeave={(e) => {
           (e.currentTarget as HTMLButtonElement).style.borderColor = "#2a2a2a";
@@ -394,7 +396,7 @@ export default function Search({ baseUrl }: SearchProps) {
                     width: "14px",
                     height: "14px",
                     border: "2px solid #1c1c1c",
-                    borderTopColor: "#00ff41",
+                    borderTopColor: "#ff596b",
                     borderRadius: "50%",
                     animation: "spin 0.6s linear infinite",
                     flexShrink: 0,
@@ -449,7 +451,7 @@ export default function Search({ baseUrl }: SearchProps) {
                       background: i === activeIndex ? "#161616" : "transparent",
                       borderLeft:
                         i === activeIndex
-                          ? `2px solid ${CAT_COLOR[entry.category] ?? "#00ff41"}`
+                          ? `2px solid ${CAT_COLOR[entry.category] ?? "#ff596b"}`
                           : "2px solid transparent",
                       transition: "background 0.1s",
                     }}

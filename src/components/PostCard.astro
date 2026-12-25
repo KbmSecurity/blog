@@ -47,7 +47,9 @@ const diffMeta = DIFFICULTY_META[difficulty];
     <div
         class:list={[
             "absolute top-0 left-0 right-0 h-[2px] transition-all duration-300 opacity-0 group-hover:opacity-100",
-            category === "privesc"
+            category === "podcast" ? "bg-[#f48fb1]"
+                : category === "tools" ? "bg-[#85d3ff]"
+                : category === "privesc"
                 ? "bg-[#ff3c3c]"
                 : category === "recon"
                   ? "bg-[#4fc3f7]"
@@ -56,7 +58,7 @@ const diffMeta = DIFFICULTY_META[difficulty];
                     : category === "exfil"
                       ? "bg-[#ff9800]"
                         : category === "evasion"
-                          ? "bg-[#00ff41]"
+                          ? "bg-[#ff596b]"
                           : category === "web"
                             ? "bg-[#26c6da]"
                             : "bg-[#82b1ff]",
@@ -132,7 +134,7 @@ const diffMeta = DIFFICULTY_META[difficulty];
         <!-- Title -->
         <h2
             class:list={[
-                "font-mono font-bold leading-snug transition-colors duration-200 group-hover:text-[var(--green)]",
+                "font-mono font-bold leading-snug transition-colors duration-200 group-hover:text-[var(--accent)]",
                 featured ? "text-xl md:text-2xl" : "text-base md:text-lg",
             ]}
         >
@@ -217,7 +219,7 @@ const diffMeta = DIFFICULTY_META[difficulty];
 
                 <!-- Read arrow — right aligned -->
                 <span
-                    class="ml-auto flex items-center gap-1 text-[var(--text-dim)] group-hover:text-[var(--green)] transition-colors duration-200"
+                    class="ml-auto flex items-center gap-1 text-[var(--text-dim)] group-hover:text-[var(--accent)] transition-colors duration-200"
                 >
                     <span data-i18n="card.read">ler</span>
                     <svg
@@ -244,7 +246,7 @@ const diffMeta = DIFFICULTY_META[difficulty];
                                 href={tagUrl(base, tag)}
                                 class="relative z-10 inline-flex items-center px-2 py-0.5 rounded text-[0.65rem] font-mono
                      text-[var(--text-dim)] bg-[var(--bg-raised)] border border-[var(--border)]
-                     hover:text-[var(--green)] hover:border-[var(--green)]/30 transition-colors duration-150"
+                     hover:text-[var(--accent)] hover:border-[var(--accent)]/30 transition-colors duration-150"
                             >
                                 #{tag}
                             </a>

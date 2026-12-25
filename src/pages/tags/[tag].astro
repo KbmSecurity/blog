@@ -235,7 +235,7 @@ const categoriesInSet = [...new Set(matchedPosts.map((p) => p.data.category))];
               href={base}
               class="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono
                      text-[var(--text-muted)] border border-[var(--border)] rounded
-                     hover:text-[var(--green)] hover:border-[var(--green)]/30
+                     hover:text-[var(--accent)] hover:border-[var(--accent)]/30
                      transition-all duration-150"
             >
               ← todos os posts
@@ -293,7 +293,7 @@ const categoriesInSet = [...new Set(matchedPosts.map((p) => p.data.category))];
                   href={`${base}tags/${t}`}
                   class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[0.65rem] font-mono
                          text-[var(--text-dim)] bg-[var(--bg-raised)] border border-[var(--border)]
-                         hover:text-[var(--green)] hover:border-[var(--green)]/30
+                         hover:text-[var(--accent)] hover:border-[var(--accent)]/30
                          transition-colors duration-150"
                   title={`${count} post${count !== 1 ? 's' : ''}`}
                 >

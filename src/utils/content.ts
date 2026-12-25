@@ -87,9 +87,9 @@ export const CATEGORY_META: Record<
   },
   evasion: {
     label: "Evasion",
-    color: "text-[#00ff41]",
-    bg: "bg-[#00ff41]/10",
-    border: "border-[#00ff41]/30",
+    color: "text-[#ff596b]",
+    bg: "bg-[#ff596b]/10",
+    border: "border-[#ff596b]/30",
     icon: "👁",
   },
   web: {
@@ -115,9 +115,9 @@ export const CATEGORY_META: Record<
   },
   tools: {
     label: "Tools",
-    color: "text-[#64ffda]",
-    bg: "bg-[#64ffda]/10",
-    border: "border-[#64ffda]/30",
+    color: "text-[#85d3ff]",
+    bg: "bg-[#85d3ff]/10",
+    border: "border-[#85d3ff]/30",
     icon: "🛠",
   },
   podcast: {
@@ -137,9 +137,9 @@ export const DIFFICULTY_META: Record<
 > = {
   easy: {
     label: "fácil",
-    color: "text-[#00ff41]",
-    bg: "bg-[#00ff41]/10",
-    border: "border-[#00ff41]/30",
+    color: "text-[#96d6ff]",
+    bg: "bg-[#96d6ff]/10",
+    border: "border-[#96d6ff]/30",
   },
   medium: {
     label: "médio",
