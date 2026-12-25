@@ -54,6 +54,7 @@ const breadcrumbs = [
 ---
 
 <BaseLayout
+    class={category === "podcast" ? "podcast-page" : ""}
     title={`${title} — r3d/ops`}
     description={description}
     type="article"
@@ -77,7 +78,7 @@ const breadcrumbs = [
             left: 0;
             right: 0;
             height: 2px;
-            background: var(--green);
+            background: var(--accent);
             transform: scaleX(0);
             transform-origin: left center;
             z-index: 9999;
@@ -280,7 +281,7 @@ const breadcrumbs = [
                                         href={tagUrl(base, tag)}
                                         class="inline-flex items-center px-2.5 py-1 rounded text-[0.68rem] font-mono
                          text-[var(--text-dim)] bg-[var(--bg-raised)] border border-[var(--border)]
-                         hover:text-[var(--green)] hover:border-[var(--green)]/30
+                         hover:text-[var(--accent)] hover:border-[var(--accent)]/30
                          transition-colors duration-150"
                                     >
                                         #{tag}
@@ -356,8 +357,8 @@ const breadcrumbs = [
                 <!-- ── Audio episode player (podcast) ─────────────────────────────── -->
                 {
                     post.data.audio && (
-                        <div class="mb-8 p-4 rounded-lg border border-[var(--green)]/20 bg-[var(--green)]/5 animate-fade-in-up animate-delay-1">
-                            <div class="flex items-center gap-2 mb-3 text-[var(--green)] font-mono text-[0.7rem] uppercase tracking-widest">
+                        <div class="mb-8 p-4 rounded-lg border border-[#f48fb1]/30 bg-[#f48fb1]/5 animate-fade-in-up animate-delay-1">
+                            <div class="flex items-center gap-2 mb-3 text-[var(--accent)] font-mono text-[0.7rem] uppercase tracking-widest">
                                 <span>🎙</span>
                                 <span data-i18n="post.audio.listen">Ouça o episódio</span>
                             </div>
@@ -373,7 +374,7 @@ const breadcrumbs = [
                                 <a
                                     href={`${base}${post.data.audio}`}
                                     download
-                                    class="inline-flex items-center gap-1.5 text-[0.7rem] font-mono text-[var(--text-dim)] hover:text-[var(--green)] transition-colors duration-150"
+                                    class="inline-flex items-center gap-1.5 text-[0.7rem] font-mono text-[#f48fb1] hover:text-[#ffc0d5] hover:underline transition-colors duration-150"
                                 >
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
@@ -406,7 +407,7 @@ const breadcrumbs = [
                                             href={tagUrl(base, tag)}
                                             class="inline-flex items-center px-3 py-1.5 rounded text-xs font-mono
                            text-[var(--text-muted)] bg-[var(--bg-card)] border border-[var(--border)]
-                           hover:text-[var(--green)] hover:border-[var(--green)]/30
+                           hover:text-[var(--accent)] hover:border-[var(--accent)]/30
                            transition-colors duration-150"
                                         >
                                             #{tag}
@@ -449,7 +450,7 @@ const breadcrumbs = [
                             href={base}
                             class="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono
                      text-[var(--text-muted)] border border-[var(--border)] rounded
-                     hover:text-[var(--green)] hover:border-[var(--green)]/30
+                     hover:text-[var(--accent)] hover:border-[var(--accent)]/30
                      transition-all duration-150"
                         >
                             <svg
@@ -471,7 +472,7 @@ const breadcrumbs = [
                             href={categoryUrl(base, category)}
                             class="inline-flex items-center gap-2 px-4 py-2 text-sm font-mono
                      text-[var(--text-muted)] border border-[var(--border)] rounded
-                     hover:text-[var(--green)] hover:border-[var(--green)]/30
+                     hover:text-[var(--accent)] hover:border-[var(--accent)]/30
                      transition-all duration-150"
                         >
                             mais {catMeta.label}

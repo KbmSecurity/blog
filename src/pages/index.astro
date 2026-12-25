@@ -55,21 +55,10 @@ const totalTags   = getAllTags(publishedPT).length;
 >
 
   <!-- ── Hero ──────────────────────────────────────────────────────────────── -->
-  <section class="relative border-b border-[#1c1c1c] overflow-hidden">
-
-    <!-- Background grid pattern -->
-    <div
-      aria-hidden="true"
-      class="absolute inset-0 opacity-[0.03]"
-      style="background-image: linear-gradient(#00ff41 1px, transparent 1px), linear-gradient(90deg, #00ff41 1px, transparent 1px); background-size: 40px 40px;"
-    ></div>
-
-    <!-- Radial glow -->
-    <div
-      aria-hidden="true"
-      class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] opacity-[0.07]"
-      style="background: radial-gradient(ellipse at center, #00ff41 0%, transparent 70%);"
-    ></div>
+  <section class="kbm-cover relative border-b border-[#1c1c1c] overflow-hidden">
+    <div aria-hidden="true" class="kbm-mesh absolute inset-0"></div>
+    <img aria-hidden="true" alt="" width="1860" height="1320"
+         class="kbm-art" src={`${base}kbm-study.webp`} />
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       <div class="max-w-3xl">
@@ -101,7 +90,7 @@ const totalTags   = getAllTags(publishedPT).length;
             href="https://www.kbmsecurity.com.br"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-[#00ff41] hover:underline"
+            class="text-[#ff596b] hover:underline"
           >KBM Security</a>.
         </p>
 
@@ -110,8 +99,8 @@ const totalTags   = getAllTags(publishedPT).length;
           <a
             href="#destaques"
             class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-mono font-semibold
-                   bg-[#00ff41]/10 text-[#00ff41] border border-[#00ff41]/30 rounded
-                   hover:bg-[#00ff41]/15 hover:border-[#00ff41]/60
+                   bg-[#ff596b]/10 text-[#ff596b] border border-[#ff596b]/30 rounded
+                   hover:bg-[#ff596b]/15 hover:border-[#ff596b]/60
                    transition-all duration-200"
           >
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -140,9 +129,9 @@ const totalTags   = getAllTags(publishedPT).length;
         <!-- Stats row -->
         <div class="flex flex-wrap gap-6 text-xs font-mono animate-fade-in-up animate-delay-4">
           <div class="flex items-center gap-2">
-            <span class="w-1.5 h-1.5 rounded-full bg-[#00ff41]"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-[#ff596b]"></span>
             <span class="text-[#444d56]">posts:</span>
-            <span class="text-[#00ff41]">{totalPosts}</span>
+            <span class="text-[#ff596b]">{totalPosts}</span>
           </div>
           <div class="flex items-center gap-2">
             <span class="w-1.5 h-1.5 rounded-full bg-[#4fc3f7]"></span>
@@ -170,11 +159,11 @@ const totalTags   = getAllTags(publishedPT).length;
 
   <!-- ── Podcast highlight ──────────────────────────────────────────────────── -->
   {latestPodcast && (
-    <section class="border-b border-[#1c1c1c]">
+    <section class="podcast-highlight border-b border-[#1c1c1c]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div class="flex items-center justify-between mb-6">
           <h2 class="section-heading">🎙 podcast — briefing cyber</h2>
-          <a href={tagUrl(base, 'podcast')} class="text-[0.7rem] font-mono text-[#6e7681] hover:text-[#f48fb1] transition-colors">todos os episódios →</a>
+          <a href={tagUrl(base, 'podcast')} class="text-[0.7rem] font-mono text-[#f48fb1] hover:text-[#ffc0d5] hover:underline transition-colors">todos os episódios →</a>
         </div>
 
         <div class="relative overflow-hidden rounded-lg border border-[#f48fb1]/25 bg-[#111111]">
@@ -248,7 +237,7 @@ const totalTags   = getAllTags(publishedPT).length;
           href={postUrl(base, featured.id)}
           class="group block relative overflow-hidden rounded-lg border border-[#1c1c1c]
                  bg-[#111111] hover:border-[#2a2a2a] transition-all duration-300
-                 hover:-translate-y-0.5 hover:shadow-[0_8px_32px_rgba(0,255,65,0.05)]"
+                 hover:-translate-y-0.5 hover:shadow-[0_8px_32px_rgba(255,89,107,0.05)]"
         >
           <!-- Top accent -->
           <div
@@ -257,10 +246,10 @@ const totalTags   = getAllTags(publishedPT).length;
               featured.data.category === 'privesc'     ? 'bg-[#ff3c3c]' :
               featured.data.category === 'recon'       ? 'bg-[#4fc3f7]' :
               featured.data.category === 'lateral'     ? 'bg-[#c792ea]' :
-              featured.data.category === 'evasion'     ? 'bg-[#00ff41]' :
+              featured.data.category === 'evasion'     ? 'bg-[#ff596b]' :
               featured.data.category === 'web'         ? 'bg-[#26c6da]' :
               featured.data.category === 'exfil'       ? 'bg-[#ff9800]' :
-              featured.data.category === 'tools'       ? 'bg-[#64ffda]' :
+              featured.data.category === 'tools'       ? 'bg-[#85d3ff]' :
               featured.data.category === 'podcast'     ? 'bg-[#f48fb1]' :
                                                          'bg-[#82b1ff]',
             ]}
@@ -287,7 +276,7 @@ const totalTags   = getAllTags(publishedPT).length;
             </div>
 
             <h3 class="text-xl md:text-2xl lg:text-3xl font-bold font-mono text-[#c9d1d9]
-                       group-hover:text-[#00ff41] transition-colors duration-200 mb-3">
+                       group-hover:text-[#ff596b] transition-colors duration-200 mb-3">
               {featured.data.title}
             </h3>
 
@@ -302,7 +291,7 @@ const totalTags   = getAllTags(publishedPT).length;
               <span>
                 {featured.data.readingTime ?? calcReadingTime(featured.body)} min read
               </span>
-              <span class="ml-auto flex items-center gap-1.5 text-[#6e7681] group-hover:text-[#00ff41] transition-colors">
+              <span class="ml-auto flex items-center gap-1.5 text-[#6e7681] group-hover:text-[#ff596b] transition-colors">
                 <span data-i18n="index.featured.readPost">ler post</span>
                 <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200"
                   fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -357,7 +346,7 @@ const totalTags   = getAllTags(publishedPT).length;
             href={base}
             class="inline-flex items-center gap-2 px-6 py-2.5 text-sm font-mono
                    text-[#6e7681] border border-[#1c1c1c] rounded
-                   hover:text-[#00ff41] hover:border-[#00ff41]/30
+                   hover:text-[#ff596b] hover:border-[#ff596b]/30
                    transition-all duration-200"
           >
             ver todos os {totalPosts} posts
@@ -384,7 +373,7 @@ const totalTags   = getAllTags(publishedPT).length;
               href={tagUrl(base, tag)}
               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border text-xs font-mono
                      text-[#6e7681] border-[#1c1c1c] bg-[#111111]
-                     hover:text-[#00ff41] hover:border-[#00ff41]/30 hover:bg-[#00ff41]/5
+                     hover:text-[#ff596b] hover:border-[#ff596b]/30 hover:bg-[#ff596b]/5
                      transition-all duration-150"
             >
               #{tag}
@@ -438,7 +427,7 @@ const totalTags   = getAllTags(publishedPT).length;
         <!-- RSS hint -->
         <p class="mt-6 text-[0.65rem] text-[#444d56] font-mono">
           <span data-i18n="index.rss.pre">Assine via</span>{' '}
-          <a href={`${base}feed.xml`} class="text-[#6e7681] hover:text-[#00ff41] transition-colors underline">
+          <a href={`${base}feed.xml`} class="text-[#6e7681] hover:text-[#ff596b] transition-colors underline">
             feed RSS
           </a>
           {' '}<span data-i18n="index.rss.post">— fique por dentro das novas técnicas.</span>
@@ -449,3 +438,47 @@ const totalTags   = getAllTags(publishedPT).length;
   </section>
 
 </BaseLayout>
+
+
+<style>
+  .kbm-cover {
+    background: radial-gradient(ellipse 36% 68% at 76% 50%, #3a071272, transparent 90%),
+                linear-gradient(95deg, #070809, #080708 80%, #0c0609);
+  }
+  .kbm-mesh {
+    background-image: linear-gradient(90deg, #fe324014 1px, transparent 1px),
+                      linear-gradient(#fe324014 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(90deg, #0001, #0003 40%, #000b 77%, #0004);
+  }
+  .kbm-art {
+    position: absolute;
+    pointer-events: none;
+    height: auto;
+    width: min(45%, 600px);
+    top: 50%;
+    right: max(1.5%, calc((100% - 1220px) / 2));
+    transform: translateY(-50%);
+    filter: drop-shadow(0 0 4px #fa193933);
+  }
+  @media (max-width: 1140px) {
+    .kbm-art { width: calc(100% - 606px); }
+  }
+  @media (max-width: 939px) {
+    .kbm-art { transform: none; right: 4%; top: 28px; width: 255px; }
+  }
+  @media (max-width: 767px) {
+    .kbm-art { top: 12px; width: 203px; }
+  }
+  @media (max-width: 615px) {
+    .kbm-art { top: 40px; width: 150px; }
+  }
+  @media (max-width: 535px) {
+    .kbm-art { top: 72px; width: 114px; }
+  }
+  @media (max-width: 435px) {
+    .kbm-art { top: 93px; width: min(27.5%, 107px); }
+  }
+  .podcast-highlight { --accent: var(--podcast); }
+  .podcast-highlight .section-heading { color: var(--podcast); }
+</style>

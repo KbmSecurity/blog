@@ -23,7 +23,7 @@ const path = Astro.url.pathname;
             >
                 <span class="w-2.5 h-2.5 rounded-full bg-[#ff3c3c]/70"></span>
                 <span class="w-2.5 h-2.5 rounded-full bg-[#ffd700]/70"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-[#00ff41]/70"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-[#ff596b]/70"></span>
                 <span
                     class="flex-1 text-center text-[#444d56] text-[0.6rem] font-mono tracking-wide"
                 >
@@ -35,10 +35,10 @@ const path = Astro.url.pathname;
             <div class="p-6 font-mono text-sm space-y-2">
                 <!-- Command 1: cat the missing path -->
                 <div class="flex items-center gap-2 flex-wrap">
-                    <span class="text-[#00ff41]">root@kbm</span>
+                    <span class="text-[#ff596b]">root@kbm</span>
                     <span class="text-[#444d56]">:</span>
                     <span class="text-[#4fc3f7]">~/r3d/ops</span>
-                    <span class="text-[#00ff41]">$</span>
+                    <span class="text-[#ff596b]">$</span>
                     <span class="text-[#c9d1d9]"
                         >cat <span class="text-[#ffd700]">{path}</span></span
                     >
@@ -50,10 +50,10 @@ const path = Astro.url.pathname;
 
                 <!-- Command 2: exit code -->
                 <div class="flex items-center gap-2 mt-3 flex-wrap">
-                    <span class="text-[#00ff41]">root@kbm</span>
+                    <span class="text-[#ff596b]">root@kbm</span>
                     <span class="text-[#444d56]">:</span>
                     <span class="text-[#4fc3f7]">~/r3d/ops</span>
-                    <span class="text-[#00ff41]">$</span>
+                    <span class="text-[#ff596b]">$</span>
                     <span class="text-[#c9d1d9]">echo $?</span>
                 </div>
 
@@ -65,10 +65,10 @@ const path = Astro.url.pathname;
 
                 <!-- Command 3: ls available sections -->
                 <div class="flex items-center gap-2 mt-3 flex-wrap">
-                    <span class="text-[#00ff41]">root@kbm</span>
+                    <span class="text-[#ff596b]">root@kbm</span>
                     <span class="text-[#444d56]">:</span>
                     <span class="text-[#4fc3f7]">~/r3d/ops</span>
-                    <span class="text-[#00ff41]">$</span>
+                    <span class="text-[#ff596b]">$</span>
                     <span class="text-[#c9d1d9]">ls -1 {base}</span>
                 </div>
 
@@ -93,7 +93,7 @@ const path = Astro.url.pathname;
                     >
                     <a
                         href={`${base}tags/evasion`}
-                        class="text-[#00ff41] hover:underline">evasion/</a
+                        class="text-[#ff596b] hover:underline">evasion/</a
                     >
                     <a
                         href={`${base}tags/web`}
@@ -107,10 +107,10 @@ const path = Astro.url.pathname;
 
                 <!-- Command 4: suggest fix -->
                 <div class="flex items-center gap-2 mt-3 flex-wrap">
-                    <span class="text-[#00ff41]">root@kbm</span>
+                    <span class="text-[#ff596b]">root@kbm</span>
                     <span class="text-[#444d56]">:</span>
                     <span class="text-[#4fc3f7]">~/r3d/ops</span>
-                    <span class="text-[#00ff41]">$</span>
+                    <span class="text-[#ff596b]">$</span>
                     <span class="text-[#c9d1d9]"
                         >cd <a
                             href={base}
@@ -121,12 +121,12 @@ const path = Astro.url.pathname;
 
                 <!-- Blinking cursor -->
                 <div class="flex items-center gap-2 mt-1">
-                    <span class="text-[#00ff41]">root@kbm</span>
+                    <span class="text-[#ff596b]">root@kbm</span>
                     <span class="text-[#444d56]">:</span>
                     <span class="text-[#4fc3f7]">~/blog</span>
-                    <span class="text-[#00ff41]">$</span>
+                    <span class="text-[#ff596b]">$</span>
                     <span
-                        class="inline-block w-[0.55em] h-[1.1em] bg-[#00ff41] align-middle"
+                        class="inline-block w-[0.55em] h-[1.1em] bg-[#ff596b] align-middle"
                         style="animation: blink 1s step-end infinite;"></span>
                 </div>
             </div>
@@ -146,8 +146,8 @@ const path = Astro.url.pathname;
                 <a
                     href={base}
                     class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-mono font-semibold
-                 bg-[#00ff41]/10 text-[#00ff41] border border-[#00ff41]/30 rounded
-                 hover:bg-[#00ff41]/15 hover:border-[#00ff41]/60 transition-all duration-200"
+                 bg-[#ff596b]/10 text-[#ff596b] border border-[#ff596b]/30 rounded
+                 hover:bg-[#ff596b]/15 hover:border-[#ff596b]/60 transition-all duration-200"
                 >
                     <svg
                         width="14"

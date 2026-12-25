@@ -24,8 +24,8 @@
             --bg-raised:   #161616;
             --border:      #1c1c1c;
             --border-b:    #2a2a2a;
-            --green:       #00ff41;
-            --green-dim:   #00cc33;
+            --accent:       #ff596b;
+            --accent-dim:   #f04558;
             --red:         #ff3c3c;
             --yellow:      #ffd700;
             --blue:        #4fc3f7;
@@ -49,10 +49,10 @@
           ::-webkit-scrollbar-thumb { background: var(--border-b); border-radius: 2px; }
           ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
 
-          ::selection { background: rgba(0,255,65,.15); color: var(--green); }
+          ::selection { background: rgba(255,89,107,.15); color: var(--accent); }
 
           a { color: var(--blue); text-decoration: none; transition: color .15s; }
-          a:hover { color: var(--green); }
+          a:hover { color: var(--accent); }
 
           /* ── Header ── */
           .site-header {
@@ -84,7 +84,7 @@
           .feed-title {
             font-size: 1rem;
             font-weight: 700;
-            color: var(--green);
+            color: var(--accent);
             margin: 0 0 .25rem;
             letter-spacing: -.01em;
           }
@@ -111,9 +111,9 @@
             color: #ff5800;
           }
           .badge-count {
-            background: rgba(0,255,65,.07);
-            border: 1px solid rgba(0,255,65,.2);
-            color: var(--green);
+            background: rgba(255,89,107,.07);
+            border: 1px solid rgba(255,89,107,.2);
+            color: var(--accent);
           }
 
           /* ── Layout ── */
@@ -130,14 +130,14 @@
             border: 1px solid var(--border);
             border-radius: 6px;
           }
-          .prompt-host { color: var(--green); }
+          .prompt-host { color: var(--accent); }
           .prompt-sep  { color: var(--text-dim); }
           .prompt-path { color: var(--blue); }
           .prompt-cmd  { color: var(--text); }
           .cursor {
             display: inline-block;
             width: .5em; height: 1em;
-            background: var(--green);
+            background: var(--accent);
             animation: blink 1s step-end infinite;
             vertical-align: text-bottom;
             margin-left: 2px;
@@ -155,7 +155,7 @@
             display: block;
           }
           .post-card:hover {
-            border-color: var(--green-dim);
+            border-color: var(--accent-dim);
             transform: translateY(-1px);
           }
 
@@ -175,7 +175,7 @@
             line-height: 1.35;
             transition: color .15s;
           }
-          .post-card:hover .post-title { color: var(--green); }
+          .post-card:hover .post-title { color: var(--accent); }
 
           .post-date {
             font-size: .65rem;
@@ -217,7 +217,7 @@
             color: var(--blue);
             display: flex; align-items: center; gap: .25rem;
           }
-          .read-link:hover { color: var(--green); }
+          .read-link:hover { color: var(--accent); }
           .read-link::after { content: " →"; }
 
           /* ── Footer ── */
@@ -230,7 +230,7 @@
             margin-top: 3rem;
           }
           .site-footer a { color: var(--text-muted); }
-          .site-footer a:hover { color: var(--green); }
+          .site-footer a:hover { color: var(--accent); }
 
           /* ── Animations ── */
           @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }

@@ -39,9 +39,9 @@ export default function TOC({ headings }: TOCProps) {
       linksRef.current.forEach((link, slug) => {
         const isActive = slug === id;
         const isH3 = tocHeadings.find((h) => h.slug === slug)?.depth === 3;
-        link.style.color = isActive ? "var(--green)" : "var(--text-muted)";
+        link.style.color = isActive ? "var(--accent)" : "var(--text-muted)";
         link.style.borderLeft = isActive
-          ? "2px solid var(--green)"
+          ? "2px solid var(--accent)"
           : "2px solid transparent";
         link.style.paddingLeft = isH3 ? "1.25rem" : "0.5rem";
       });
@@ -142,7 +142,7 @@ export default function TOC({ headings }: TOCProps) {
           marginBottom: "0.75rem",
         }}
       >
-        <span style={{ color: "var(--green)", fontSize: "0.7rem" }}>{">"}</span>
+        <span style={{ color: "var(--accent)", fontSize: "0.7rem" }}>{">"}</span>
         <span
           style={{
             color: "var(--text-muted)",
@@ -193,7 +193,7 @@ export default function TOC({ headings }: TOCProps) {
                 onMouseEnter={(e) => {
                   if (
                     (e.currentTarget as HTMLElement).style.color !==
-                    "var(--green)"
+                    "var(--accent)"
                   ) {
                     (e.currentTarget as HTMLElement).style.color =
                       "var(--text)";
@@ -202,7 +202,7 @@ export default function TOC({ headings }: TOCProps) {
                 onMouseLeave={(e) => {
                   if (
                     (e.currentTarget as HTMLElement).style.color !==
-                    "var(--green)"
+                    "var(--accent)"
                   ) {
                     (e.currentTarget as HTMLElement).style.color =
                       "var(--text-muted)";
@@ -240,7 +240,7 @@ export default function TOC({ headings }: TOCProps) {
             style={{
               height: "100%",
               width: "100%",
-              background: "var(--green-dim)",
+              background: "var(--accent-dim)",
               borderRadius: "1px",
               transform: "scaleX(0)",
               transformOrigin: "left center",
