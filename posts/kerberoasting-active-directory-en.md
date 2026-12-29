@@ -8,7 +8,7 @@ difficulty: medium
 mitre_tactic: TA0006
 mitre_technique: T1558.003
 tags: [kerberoasting, kerberos, active-directory, spn, impacket, hashcat]
-status: draft
+status: published
 lang: en
 lang_original: pt
 readingTime: 11
