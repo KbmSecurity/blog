@@ -8,7 +8,7 @@ difficulty: hard
 mitre_tactic: TA0004
 mitre_technique: T1098
 tags: [aws, iam, cloud, privesc, passrole, pacu, blue-team]
-status: draft
+status: published
 lang: pt
 readingTime: 11
 ---
